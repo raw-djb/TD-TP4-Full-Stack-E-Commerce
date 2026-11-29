@@ -198,9 +198,3 @@ Sign in with the admin email and password from the `.env` file. A "Dashboard" bu
 - Admin rights are checked on the server for every admin request.
 - Login attempts are limited to protect against brute force.
 
-## Possible improvements
-
-- Online card payment (for example Stripe).
-- Image upload for products.
-- Show the customer's orders from the database in the Account page (the route `GET /api/orders/mine` already exists).
-- Password reset by email.
